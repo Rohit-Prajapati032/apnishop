@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payment Page</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background: #f5f5f5;
+        padding: 30px;
+      }
+
+      .payment-page {
+        max-width: 1400px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: 260px 1fr 350px;
+        gap: 20px;
+      }
+
+      /* Left Sidebar */
+
+      .payment-methods {
+        background: #fff;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        overflow: hidden;
+      }
+
+      .method {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 18px;
+        cursor: pointer;
+        border-bottom: 1px solid #eee;
+        transition: 0.3s;
+      }
+
+      .method i {
+        font-size: 20px;
+      }
+
+      .method:hover {
+        background: #f8f8f8;
+      }
+
+      .method.active {
+        background: #000;
+        color: #fff;
+      }
+
+      /* Center Content */
+
+      .payment-content {
+        background: #fff;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        padding: 25px;
+      }
+
+      .payment-content h2 {
+        margin-bottom: 20px;
+      }
+
+      .upi-apps {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        margin-bottom: 25px;
+      }
+
+      .upi-card {
+        width: 130px;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        padding: 15px;
+        text-align: center;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .upi-card:hover {
+        border-color: #000;
+        transform: translateY(-3px);
+      }
+
+      .upi-card img {
+        width: 60px;
+        height: 60px;
+        object-fit: contain;
+        margin-bottom: 10px;
+      }
+
+      .payment-content input {
+        width: 100%;
+        padding: 14px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        margin-bottom: 20px;
+      }
+
+      .pay-now {
+        width: 100%;
+        padding: 15px;
+        border: none;
+        border-radius: 8px;
+        background: #000;
+        color: #fff;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+
+      /* Right Summary */
+
+      .payment-summary {
+        background: #fff;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        padding: 25px;
+        height: fit-content;
+      }
+
+      .payment-summary h3 {
+        margin-bottom: 20px;
+      }
+
+      .cards-supported {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 20px;
+      }
+
+      .cards-supported img {
+        width: 45px;
+        height: 30px;
+        object-fit: contain;
+      }
+
+      .row {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 15px;
+      }
+
+      .total {
+        margin-top: 15px;
+        padding-top: 15px;
+        border-top: 1px solid #ddd;
+        font-size: 18px;
+        font-weight: 700;
+      }
+
+      .place-order {
+        width: 100%;
+        padding: 15px;
+        margin-top: 20px;
+        border: none;
+        border-radius: 8px;
+        background: #000;
+        color: #fff;
+        font-size: 16px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+
+      /* Responsive */
+
+      @media (max-width: 992px) {
+        .payment-page {
+          grid-template-columns: 1fr;
+        }
+
+        .upi-apps {
+          justify-content: center;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <section class="payment-page">
+      <!-- Sidebar -->
+      <div class="payment-methods">
+        <div class="method active">
+          <i class="fa-solid fa-qrcode"></i>
+          <span>UPI</span>
+        </div>
+
+        <div class="method">
+          <i class="fa-regular fa-credit-card"></i>
+          <span>Cards</span>
+        </div>
+
+        <div class="method">
+          <i class="fa-solid fa-wallet"></i>
+          <span>Wallets</span>
+        </div>
+
+        <div class="method">
+          <i class="fa-solid fa-building-columns"></i>
+          <span>Net Banking</span>
+        </div>
+
+        <div class="method">
+          <i class="fa-solid fa-money-bill-wave"></i>
+          <span>Cash On Delivery</span>
+        </div>
+      </div>
+
+      <!-- Center -->
+      <div class="payment-content">
+        <h2>Pay Using UPI</h2>
+
+        <div class="upi-apps">
+          <div class="upi-card">
+            <img
+              src="https://cdn-icons-png.flaticon.com/512/6124/6124998.png"
+              alt=""
+            />
+            <p>Google Pay</p>
+          </div>
+
+          <div class="upi-card">
+            <img
+              src="https://cdn-icons-png.flaticon.com/512/825/825454.png"
+              alt=""
+            />
+            <p>PAYTM</p>
+          </div>
+
+          <div class="upi-card">
+            <img
+              src="https://cdn-icons-png.flaticon.com/512/5968/5968299.png"
+              alt=""
+            />
+            <p>VISA</p>
+          </div>
+          <div  id="qrcode">
+           
+          </div>
+        </div>
+
+        <input type="text" placeholder="Enter UPI ID" />
+
+        <button class="pay-now">VERIFY & PAY</button>
+      </div>
+
+      <!-- Right -->
+      <div class="payment-summary">
+        <h3>PRICE DETAILS</h3>
+
+        <div class="cards-supported">
+          <img
+            src="https://cdn-icons-png.flaticon.com/512/349/349221.png"
+            alt=""
+          />
+          <img
+            src="https://cdn-icons-png.flaticon.com/512/196/196578.png"
+            alt=""
+          />
+          <img
+            src="https://cdn-icons-png.flaticon.com/512/825/825454.png"
+            alt=""
+          />
+        </div>
+        <div class="payment-info">
+          <!-- product payment info here  -->
+        </div>
+      </div>
+    </section>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="js/main.js" type="module"></script>
+  </body>
+</html>

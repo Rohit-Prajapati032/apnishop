@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My E-commerce Site</title>
+    <!-- Boxicons CSS -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsiv.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <span class="logo">APNI SHOP</span>
+        <div class="nav-links">
+          <div class="searchbar">
+            <input type="text" placeholder="Search products..." />
+            <button><i class="bx bx-search"></i></button>
+          </div>
+          <div class="link">
+            <ul>
+              <li>
+                <a href="cart.html"
+                  >
+                  <div class="cart-icon">
+                    <i class="bx bx-cart"></i>
+                    <span class="cartLength" id="cart"></span>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a href="#" id="user-icon"><i class="bx bx-user-circle"></i></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="hemburger">
+          <i class="bx bx-menu"></i>
+        </div>
+      </nav>
+      <div class="mobile-nav-links">
+        <div class="searchbar">
+          <input type="text" placeholder="Search products..." />
+          <button><i class="bx bx-search"></i></button>
+        </div>
+        <div class="link">
+          <ul>
+            <li>
+              <a href="cart.html">Cart</a>
+            </li>
+            <li>
+              <a href="login.html"><i class="bx bx-user-circle"></i></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="category">
+        <span>
+          <i class="bx bx-mobile-alt"></i>
+          <p>Mobiles</p>
+        </span>
+
+        <span>
+          <i class="bx bx-laptop"></i>
+          <p>Laptops</p>
+        </span>
+
+        <span>
+          <i class="bx bx-headphone"></i>
+          <p>Headphones</p>
+        </span>
+
+        <span>
+          <i class="bx bx-camera"></i>
+          <p>Camera</p>
+        </span>
+
+        <span>
+          <i class="bx bx-tv"></i>
+          <p>TV & Electronics</p>
+        </span>
+
+        <span>
+          <i class="bx bx-shopping-bag"></i>
+          <p>Clothing</p>
+        </span>
+
+        <span>
+          <i class="bx bx-female"></i>
+          <p>Beauty</p>
+        </span>
+
+        <span>
+          <i class="bx bx-cart"></i>
+          <p>Grocery</p>
+        </span>
+
+        <span>
+          <i class="bx bx-run"></i>
+          <p>Sports</p>
+        </span>
+
+        <span>
+          <i class="bx bx-book"></i>
+          <p>Books</p>
+        </span>
+
+        <span>
+          <i class="bx bx-football"></i>
+          <p>Toys</p>
+        </span>
+
+        <span>
+          <i class="bx bx-home"></i>
+          <p>Home Decor</p>
+        </span>
+
+        <span>
+          <i class="bx bx-fridge"></i>
+          <p>Appliances</p>
+        </span>
+
+        <span>
+          <i class="bx bx-dumbbell"></i>
+          <p>Fitness</p>
+        </span>
+
+        <span>
+          <i class="bx bx-car"></i>
+          <p>Automotive</p>
+        </span>
+
+        <span>
+          <i class="bx bx-game"></i>
+          <p>Gaming</p>
+        </span>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="carousel">
+          <div class="slide active">
+            <img
+              src="https://img.magnific.com/free-vector/gradient-shopping-discount-horizontal-sale-banner_23-2150321996.jpg?semt=ais_hybrid&w=740&q=80"
+              alt="Banner 1"
+            />
+          </div>
+
+          <div class="slide">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdzT6xLyHfBHB3BfSBsA8U16f06_g9Nk3bznr7mFzMWIMuG-N1Fh19a0Xq&s=10"
+              alt="Banner 2"
+            />
+          </div>
+
+          <div class="slide">
+            <img
+              src="https://static.vecteezy.com/system/resources/thumbnails/011/871/820/small/online-shopping-on-phone-buy-sell-business-digital-web-banner-application-money-advertising-payment-ecommerce-illustration-search-vector.jpg"
+              alt="Banner 3"
+            />
+          </div>
+
+          <button class="prev">&#10094;</button>
+          <button class="next">&#10095;</button>
+        </div>
+      </section>
+
+      <section class="products">
+        <div class="section-title">
+          <h2>Featured Products</h2>
+        </div>
+
+        <div class="product-container"></div>
+      </section>
+    </main>
+    <script src="js/main.js" type="module"></script>
+  </body>
+</html>
